@@ -1,0 +1,341 @@
+/* CV A4 — ATS-friendly, une page.
+   Deux variantes : .cv--java (vert profond) et .cv--react (bleu nuit). */
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+:root {
+  --ink: #1c2523;
+  --muted: #5a6661;
+  --line: #d7ddd9;
+  --accent: #1f4e46;
+  --accent-soft: #eef3f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #e9ece9;
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 8.7pt;
+  line-height: 1.22;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  padding: 10mm 0;
+}
+
+.cv--react {
+  --accent: #2f4f7a;
+  --accent-soft: #eef2f8;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 9mm 12mm 7mm;
+  background: #fff;
+  box-shadow: 0 2px 18px rgba(0, 0, 0, 0.12);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Header */
+
+.cv-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10mm;
+  padding-bottom: 3.2mm;
+  border-bottom: 2.5px solid var(--accent);
+}
+
+.cv-header h1 {
+  margin: 0;
+  font-size: 20pt;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.cv-title {
+  margin: 1.9mm 0 0;
+  color: var(--accent);
+  font-size: 10.6pt;
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.cv-subtitle {
+  margin: 0.9mm 0 0;
+  color: var(--muted);
+  font-size: 8.4pt;
+  line-height: 1.25;
+}
+
+.cv-contact {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: right;
+  color: var(--muted);
+  font-size: 8.7pt;
+  line-height: 1.55;
+}
+
+.cv-contact li {
+  white-space: nowrap;
+}
+
+.cv-contact a {
+  color: var(--ink);
+}
+
+/* Summary */
+
+.cv-summary {
+  margin-top: 2.8mm;
+  padding: 2mm 2.6mm;
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  font-size: 8.8pt;
+  line-height: 1.3;
+}
+
+.cv-summary strong {
+  font-weight: 700;
+}
+
+/* Sections */
+
+.cv-section {
+  margin-top: 3mm;
+}
+
+.cv-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+  margin: 0 0 1.4mm;
+  padding-bottom: 0.8mm;
+  border-bottom: 1px solid var(--line);
+  color: var(--accent);
+  font-size: 8.3pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.cv-section h2::before {
+  content: "";
+  width: 2.3mm;
+  height: 2.3mm;
+  background: var(--accent);
+}
+
+/* Skills */
+
+.skills {
+  margin: 0;
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: 23mm minmax(0, 1fr);
+  gap: 2.5mm;
+  margin-bottom: 0.6mm;
+  font-size: 8.7pt;
+  line-height: 1.25;
+}
+
+.skill-row dt {
+  font-weight: 700;
+}
+
+.skill-row dd {
+  margin: 0;
+}
+
+/* Experience */
+
+.job {
+  margin-bottom: 2.1mm;
+}
+
+.job:last-child {
+  margin-bottom: 0;
+}
+
+.job-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6mm;
+}
+
+.job-title {
+  margin: 0;
+  font-size: 9.7pt;
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.job-company {
+  margin: 0.3mm 0 0;
+  color: var(--muted);
+  font-size: 8.7pt;
+}
+
+.job-dates {
+  flex: none;
+  margin: 0;
+  color: var(--muted);
+  font-size: 8.3pt;
+  white-space: nowrap;
+}
+
+.job ul {
+  margin: 1mm 0 0.6mm 4.2mm;
+  padding: 0;
+}
+
+.job li {
+  margin: 0 0 0.35mm;
+  padding-left: 0.4mm;
+  font-size: 8.7pt;
+  line-height: 1.25;
+}
+
+.job li::marker {
+  color: var(--accent);
+}
+
+.stack {
+  margin: 0;
+  color: var(--muted);
+  font-size: 8.2pt;
+  line-height: 1.25;
+}
+
+.stack strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Projects */
+
+.project {
+  margin: 0 0 1.2mm;
+  font-size: 8.7pt;
+  line-height: 1.25;
+}
+
+.project:last-child {
+  margin-bottom: 0;
+}
+
+.project strong {
+  font-weight: 700;
+}
+
+.project a {
+  color: var(--accent);
+}
+
+/* Education */
+
+.edu-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5mm;
+  margin-bottom: 0.6mm;
+}
+
+.edu-row:last-child {
+  margin-bottom: 0;
+}
+
+.edu-title {
+  font-size: 9pt;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.edu-school {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 8.5pt;
+}
+
+.edu-dates {
+  flex: none;
+  color: var(--muted);
+  font-size: 8.3pt;
+  white-space: nowrap;
+}
+
+/* Footer */
+
+.cv-footer {
+  margin-top: 2.2mm;
+  padding-top: 1.4mm;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 8.2pt;
+  line-height: 1.25;
+}
+
+.cv-footer p {
+  margin: 0 0 0.8mm;
+}
+
+.cv-footer p:last-child {
+  margin-bottom: 0;
+}
+
+.cv-footer strong {
+  color: var(--ink);
+}
+
+/* Print */
+
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+
+  body {
+    padding: 0;
+  }
+
+  .page {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+    padding: 9mm 12mm 7mm;
+    box-shadow: none;
+  }
+
+  a {
+    color: var(--ink);
+  }
+}

@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cap 17 — Carnet de candidatures</title>
+  <meta name="description" content="Un carnet de bord pour trier les offres autour de Tonnay-Boutonne, préparer ses dossiers de candidature et suivre ses relances.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9c.12.6.54 1.1 1.1 1.3H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51.7Z"></path></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"></path><path d="m20 4-9 9"></path><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"></path></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1.5"></rect><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"></path></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 20h14"></path></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"></path></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.5"></circle></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 4h4M6 7l1 13h10l1-13M10 11v5M14 11v5"></path></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1.5"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#offres" data-view="offers" aria-label="Cap 17, retour aux offres">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="20" cy="20" r="15"></circle>
+            <path d="M20 3v6M20 31v6M3 20h6M31 20h6"></path>
+            <path d="m25 15-3 7-7 3 3-7 7-3Z"></path>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Cap 17</strong>
+          <span>Carnet de candidatures</span>
+        </span>
+      </a>
+
+      <div class="topbar__meta" aria-label="Point de départ">
+        <span class="topbar__coord">46.03° N / 0.70° O</span>
+        <span class="topbar__base">Départ : Tonnay-Boutonne</span>
+      </div>
+
+      <nav class="view-tabs" aria-label="Vues principales">
+        <button class="view-tab is-active" type="button" data-view="offers" aria-pressed="true">Offres</button>
+        <button class="view-tab" type="button" data-view="applications" aria-pressed="false">
+          Candidatures
+          <span class="tab-count" id="tab-app-count">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar__actions">
+        <button class="btn btn--paper" type="button" id="btn-add">
+          <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+          Ajouter une offre
+        </button>
+        <button class="icon-btn icon-btn--paper" type="button" id="btn-settings" aria-label="Réglages et sauvegarde">
+          <svg class="icon" aria-hidden="true"><use href="#i-settings"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="rail" aria-label="Point de départ, profil et filtres">
+      <section class="rail-card rail-card--base">
+        <div class="base-head">
+          <span class="base-dot" aria-hidden="true"></span>
+          <div>
+            <p class="label">Point de départ</p>
+            <h2>Tonnay-Boutonne</h2>
+          </div>
+        </div>
+        <ol class="route" id="route">
+          <li>
+            <button type="button" class="route-stop is-active" data-band="all" aria-pressed="true">
+              <span class="route-dot" aria-hidden="true"></span>
+              <span class="route-place">Toutes les distances</span>
+              <span class="route-time">0–50 min</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="route-stop" data-band="near" aria-pressed="false">
+              <span class="route-dot" aria-hidden="true"></span>
+              <span class="route-place">Pons / St-Jean-d’Angély</span>
+              <span class="route-time">15–25 min</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="route-stop" data-band="mid" aria-pressed="false">
+              <span class="route-dot" aria-hidden="true"></span>
+              <span class="route-place">Saintes / Rochefort / Niort</span>
+              <span class="route-time">30–45 min</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="route-stop" data-band="far" aria-pressed="false">
+              <span class="route-dot" aria-hidden="true"></span>
+              <span class="route-place">La Rochelle</span>
+              <span class="route-time">50 min</span>
+            </button>
+          </li>
+        </ol>
+      </section>
+
+      <section class="rail-card rail-card--stats" aria-label="Chiffres du carnet">
+        <div class="stat">
+          <span class="stat__num" id="stat-offers">0</span>
+          <span class="stat__label">offres suivies</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-dossiers">0</span>
+          <span class="stat__label">dossiers</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" id="stat-followups">0</span>
+          <span class="stat__label">relances</span>
+        </div>
+      </section>
+
+      <section class="rail-card rail-card--profile">
+        <div class="rail-head">
+          <h2>Mon profil</h2>
+          <button type="button" class="text-btn" id="btn-profile">Modifier</button>
+        </div>
+        <p class="profile-summary" id="profile-summary">Complète ton profil pour générer des lettres prêtes à envoyer.</p>
+      </section>
+
+      <section class="rail-card rail-card--filters">
+        <div class="rail-head">
+          <h2>Affiner</h2>
+          <button type="button" class="text-btn" id="reset-filters">Tout effacer</button>
+        </div>
+
+        <label class="search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input type="search" id="search-input" placeholder="Entreprise, poste, techno…" autocomplete="off">
+        </label>
+
+        <fieldset class="filter-group">
+          <legend>Contrat</legend>
+          <div class="chips" data-filter="contract">
+            <button type="button" class="chip is-active" data-value="all" aria-pressed="true">Tous</button>
+            <button type="button" class="chip" data-value="CDI" aria-pressed="false">CDI</button>
+            <button type="button" class="chip" data-value="CDD" aria-pressed="false">CDD</button>
+            <button type="button" class="chip" data-value="Freelance" aria-pressed="false">Freelance</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Télétravail</legend>
+          <div class="chips" data-filter="remote">
+            <button type="button" class="chip is-active" data-value="all" aria-pressed="true">Tous</button>
+            <button type="button" class="chip" data-value="2" aria-pressed="false">2 j+</button>
+            <button type="button" class="chip" data-value="4" aria-pressed="false">4 j+</button>
+            <button type="button" class="chip" data-value="none" aria-pressed="false">Aucun</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Niveau</legend>
+          <div class="chips" data-filter="level">
+            <button type="button" class="chip is-active" data-value="all" aria-pressed="true">Tous</button>
+            <button type="button" class="chip" data-value="junior" aria-pressed="false">Junior</button>
+            <button type="button" class="chip" data-value="confirme" aria-pressed="false">Confirmé</button>
+            <button type="button" class="chip" data-value="senior" aria-pressed="false">Senior</button>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="rail-card rail-card--watch">
+        <h2>Pistes spontanées</h2>
+        <p class="rail-note">Pas d’offre ouverte, mais ça vaut un message.</p>
+        <ul class="watch-list">
+          <li><a href="https://www.soluris.fr" target="_blank" rel="noopener">Soluris <span>Saintes</span></a></li>
+          <li><a href="https://sellsy.welcomekit.co" target="_blank" rel="noopener">Sellsy <span>La Rochelle</span></a></li>
+          <li><a href="https://www.hellowork.com/fr-fr/entreprises/mapa-2145/ville_saint-jean-d-angely-17400.html" target="_blank" rel="noopener">MAPA <span>St-Jean-d’Angély</span></a></li>
+        </ul>
+      </section>
+    </aside>
+
+    <main id="main">
+      <section class="view" id="view-offers">
+        <header class="view-head">
+          <div class="view-head__copy">
+            <p class="label">Veille locale</p>
+            <h1>Offres suivies</h1>
+            <p class="deck">Classées par temps de trajet depuis Tonnay-Boutonne. Prépare un dossier, ouvre l’offre, puis marque ta candidature comme envoyée.</p>
+          </div>
+          <div class="view-tools">
+            <label class="sort-control">Trier
+              <select id="sort-select">
+                <option value="distance">par trajet</option>
+                <option value="date">par date</option>
+              </select>
+            </label>
+          </div>
+        </header>
+
+        <div class="offer-summary" id="offer-summary" aria-live="polite"></div>
+        <div class="offers-list" id="offers-list"></div>
+      </section>
+
+      <section class="view" id="view-applications" hidden>
+        <header class="view-head">
+          <div class="view-head__copy">
+            <p class="label">Suivi</p>
+            <h1>Registre des candidatures</h1>
+            <p class="deck">Ce que tu as préparé, envoyé, et ce qu’il faut relancer. Tout reste dans ce navigateur.</p>
+          </div>
+          <div class="view-tools">
+            <button type="button" class="btn btn--ghost" id="btn-export">Exporter</button>
+          </div>
+        </header>
+
+        <div class="register-stats" id="register-stats" aria-live="polite"></div>
+        <div class="applications-list" id="applications-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="drawer" id="application-dialog" aria-labelledby="app-dialog-title">
+    <form method="dialog" class="drawer__panel" id="application-form">
+      <header class="drawer__head">
+        <div>
+          <p class="label">Dossier de candidature</p>
+          <h2 id="app-dialog-title">Préparer ma candidature</h2>
+          <p class="drawer__subtitle" id="app-dialog-subtitle"></p>
+        </div>
+        <button type="button" class="icon-btn" data-close aria-label="Fermer le dossier">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+
+      <div class="drawer__body">
+        <div class="dossier-summary" id="dossier-summary"></div>
+
+        <section class="drawer-section">
+          <div class="section-head">
+            <h3>Mon profil</h3>
+            <span class="section-note">Réutilisé dans tous les dossiers</span>
+          </div>
+          <div class="form-grid form-grid--two">
+            <label>Nom
+              <input type="text" id="profile-name" autocomplete="name" placeholder="Prénom Nom">
+            </label>
+            <label>Email
+              <input type="email" id="profile-email" autocomplete="email" placeholder="prenom@exemple.fr">
+            </label>
+            <label>Téléphone
+              <input type="tel" id="profile-phone" autocomplete="tel" placeholder="06 12 34 56 78">
+            </label>
+            <label>Portfolio / LinkedIn
+              <input type="url" id="profile-portfolio" placeholder="https://…">
+            </label>
+            <label class="form-span">Lien vers mon CV
+              <input type="url" id="profile-cv" placeholder="https://… ou lien Drive">
+            </label>
+          </div>
+        </section>
+
+        <section class="drawer-section">
+          <div class="section-head">
+            <h3>Lettre de motivation</h3>
+            <div class="section-actions">
+              <button type="button" class="text-btn" id="btn-regen-letter">Régénérer</button>
+              <button type="button" class="text-btn" id="btn-copy-letter">Copier</button>
+            </div>
+          </div>
+          <label class="sr-only" for="motivation-input">Pourquoi cette offre t’intéresse</label>
+          <textarea id="motivation-input" rows="2" placeholder="Ce qui t’intéresse chez cette entreprise…"></textarea>
+          <label class="sr-only" for="letter-input">Lettre de motivation</label>
+          <textarea id="letter-input" class="letter-input" rows="12" spellcheck="true"></textarea>
+          <p class="hint">Le site ne postule pas à ta place. Il prépare le dossier ; tu valides ensuite sur le site de l’offre.</p>
+        </section>
+
+        <section class="drawer-section">
+          <div class="section-head">
+            <h3>Checklist</h3>
+            <span class="completion-badge" id="completion-badge" hidden>Dossier complet</span>
+          </div>
+          <div class="checklist">
+            <label><input type="checkbox" data-check="cv"> CV à jour</label>
+            <label><input type="checkbox" data-check="letter"> Lettre relue</label>
+            <label><input type="checkbox" data-check="link"> Offre ouverte</label>
+            <label><input type="checkbox" data-check="sent"> Candidature envoyée</label>
+          </div>
+        </section>
+
+        <section class="drawer-section">
+          <div class="section-head">
+            <h3>Suivi</h3>
+          </div>
+          <div class="form-grid form-grid--two">
+            <label>Statut
+              <select id="status-select">
+                <option value="a_preparer">À préparer</option>
+                <option value="envoyee">Envoyée</option>
+                <option value="relance">Relancée</option>
+                <option value="entretien">Entretien</option>
+                <option value="offre">Offre reçue</option>
+                <option value="refus">Refus</option>
+              </select>
+            </label>
+            <label>Relance prévue
+              <input type="date" id="followup-input">
+            </label>
+            <label class="form-span">Notes
+              <textarea id="notes-input" rows="3" placeholder="Contact, date d’entretien, retour…"></textarea>
+            </label>
+          </div>
+        </section>
+      </div>
+
+      <footer class="drawer__foot">
+        <div class="drawer__foot-left">
+          <button type="button" class="btn btn--ghost" id="btn-open-offer">
+            <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+            Ouvrir l’offre
+          </button>
+          <button type="button" class="btn btn--ghost" id="btn-download-letter">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Lettre .txt
+          </button>
+        </div>
+        <div class="drawer__foot-right">
+          <button type="button" class="btn btn--ghost" id="btn-delete-app" hidden>Supprimer</button>
+          <button type="button" class="btn btn--primary" id="btn-mark-sent">Marquer envoyée</button>
+        </div>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="add-dialog" aria-labelledby="add-dialog-title">
+    <form method="dialog" class="modal__panel" id="add-form">
+      <header class="modal__head">
+        <div>
+          <p class="label">Nouvelle piste</p>
+          <h2 id="add-dialog-title">Ajouter une offre</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close aria-label="Fermer">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+      <div class="modal__body">
+        <div class="form-grid form-grid--two">
+          <label class="form-span">Intitulé du poste
+            <input type="text" name="title" required placeholder="Développeur full-stack">
+          </label>
+          <label>Entreprise
+            <input type="text" name="company" required placeholder="Nom de l’entreprise">
+          </label>
+          <label>Ville
+            <input type="text" name="location" required placeholder="Niort">
+          </label>
+          <label>Trajet (minutes)
+            <input type="number" name="commute" min="0" max="180" step="5" value="40" required>
+          </label>
+          <label>Contrat
+            <select name="contract">
+              <option>CDI</option>
+              <option>CDD</option>
+              <option>Freelance</option>
+              <option>Spontanée</option>
+            </select>
+          </label>
+          <label>Salaire
+            <input type="text" name="salary" placeholder="35–40 K€">
+          </label>
+          <label>Télétravail
+            <input type="text" name="remote" placeholder="2 j/semaine">
+          </label>
+          <label>Niveau
+            <select name="level">
+              <option value="junior">Junior</option>
+              <option value="confirme">Confirmé</option>
+              <option value="senior">Senior</option>
+              <option value="non_precise">Non précisé</option>
+            </select>
+          </label>
+          <label>Source
+            <input type="text" name="source" placeholder="LinkedIn, Welcome to the Jungle…">
+          </label>
+          <label class="form-span">Lien de l’offre
+            <input type="url" name="url" placeholder="https://…">
+          </label>
+          <label class="form-span">Technos (séparées par des virgules)
+            <input type="text" name="stack" placeholder="Java, Spring, Angular">
+          </label>
+          <label class="form-span">Note
+            <textarea name="note" rows="2" placeholder="Pourquoi cette offre, point à vérifier…"></textarea>
+          </label>
+        </div>
+      </div>
+      <footer class="modal__foot">
+        <button type="button" class="btn btn--ghost" data-close>Annuler</button>
+        <button type="submit" class="btn btn--primary">Ajouter au carnet</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="profile-dialog" aria-labelledby="profile-dialog-title">
+    <form method="dialog" class="modal__panel" id="profile-form">
+      <header class="modal__head">
+        <div>
+          <p class="label">Identité</p>
+          <h2 id="profile-dialog-title">Mon profil</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close aria-label="Fermer">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+      <div class="modal__body">
+        <div class="form-grid form-grid--two">
+          <label>Nom
+            <input type="text" name="name" autocomplete="name" placeholder="Prénom Nom">
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" placeholder="prenom@exemple.fr">
+          </label>
+          <label>Téléphone
+            <input type="tel" name="phone" autocomplete="tel" placeholder="06 12 34 56 78">
+          </label>
+          <label>Portfolio / LinkedIn
+            <input type="url" name="portfolio" placeholder="https://…">
+          </label>
+          <label class="form-span">Lien vers mon CV
+            <input type="url" name="cv" placeholder="https://… ou lien Drive">
+          </label>
+          <label class="form-span">Pitch de départ
+            <textarea name="pitch" rows="3" placeholder="Je suis développeur junior basé en Charente-Maritime…"></textarea>
+          </label>
+        </div>
+      </div>
+      <footer class="modal__foot">
+        <button type="button" class="btn btn--ghost" data-close>Annuler</button>
+        <button type="submit" class="btn btn--primary">Enregistrer</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="settings-dialog" aria-labelledby="settings-dialog-title">
+    <form method="dialog" class="modal__panel" id="settings-form">
+      <header class="modal__head">
+        <div>
+          <p class="label">Données locales</p>
+          <h2 id="settings-dialog-title">Réglages</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close aria-label="Fermer">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+      <div class="modal__body">
+        <p class="settings-copy">Tes offres, ton profil et tes dossiers sont enregistrés dans ce navigateur. Exporte régulièrement une sauvegarde pour ne rien perdre.</p>
+        <div class="settings-actions">
+          <button type="button" class="btn btn--primary" id="btn-export-settings">Exporter la sauvegarde</button>
+          <label class="btn btn--ghost file-btn">
+            Importer une sauvegarde
+            <input type="file" id="import-input" accept="application/json">
+          </label>
+        </div>
+        <hr class="rule">
+        <p class="settings-copy">La réinitialisation efface les offres ajoutées, les dossiers et le profil de ce navigateur.</p>
+        <button type="button" class="btn btn--danger" id="btn-reset">Tout réinitialiser</button>
+      </div>
+      <footer class="modal__foot">
+        <button type="button" class="btn btn--ghost" data-close>Fermer</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
